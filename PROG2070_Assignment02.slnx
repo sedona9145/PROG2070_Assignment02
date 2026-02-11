@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="PROG2070_Assignment02.Test/PROG2070_Assignment02.Tests.csproj" Id="a63c6824-6b54-4df4-8c75-193bf0c6268c" />
+  <Project Path="PROG2070_Assignment02.Tests/PROG2070_Assignment02.Tests.csproj" Id="a63c6824-6b54-4df4-8c75-193bf0c6268c" />
   <Project Path="PROG2070_Assignment02/PROG2070_Assignment02.csproj" Id="04fe083f-fb2b-4c5d-b81c-5a050ac6ec1f" />
 </Solution>
