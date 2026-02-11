@@ -1,1 +1,14 @@
-.vs/
+.vs/*
+# Ignore build outputs
+bin/
+obj/
+
+# Ignore VS temporary files
+*.user
+*.suo
+*.cache
+*.pdb
+
+# Ignore test results
+TestResult/
+*.trx
