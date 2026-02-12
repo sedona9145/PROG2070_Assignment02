@@ -9,6 +9,109 @@ namespace PROG2070_Assignment02.Tests
     public class RectangleTest
     {
         [Test]
+        // Test that retrns the default length of 1 
+        public void GetLength_DefaultConstructor_ReturnsOne()
+        {
+            // Arrange
+            Rectangle rectangle = new Rectangle();
+            // Act 
+            int result = rectangle.GetLength();
+            // Assert
+            Assert.That(result, Is.EqualTo(1));
+        }
+
+        [Test]
+        public void GetLength_MinBoundary_ReturnsOne()
+        {
+            // Arrange
+            Rectangle rectangle = new Rectangle(1, 5);
+            // Act 
+            int result = rectangle.GetLength();
+            // Assert
+            Assert.That(result, Is.EqualTo(1));
+        }
+
+        [Test]
+        public void GetLength_MaxBoundary_ReturnsMax()
+        {
+            // Arrange
+            Rectangle rectangle = new Rectangle(4500, 10);
+            // Act 
+            int result = rectangle.GetLength();
+            // Assert
+            Assert.That(result, Is.EqualTo(4500));
+        }
+
+        // Set Length Tests()
+        [Test]
+        public void SetLength_ValidValue_LengthUpdated()
+        {
+            // Arrange
+            Rectangle rectangle = new Rectangle();
+            // Act
+            rectangle.SetLength(7);
+            // Assert
+            Assert.That(rectangle.GetLength(), Is.EqualTo(7));
+        }
+
+        [Test]
+        public void SetLength_MinBoundary_LengthUpdated()
+        {
+            // Arrange
+            Rectangle rectangle = new Rectangle();
+            // Act
+            rectangle.SetLength(1);
+            // Assert
+            Assert.That(rectangle.GetLength(), Is.EqualTo(1));
+        }
+
+        [Test]
+        public void SetLength_MaxBoundary_LengthUpdated()
+        {
+            // Arrange
+            Rectangle rectangle = new Rectangle();
+            // Act
+            rectangle.SetLength(4500);
+            // Assert
+            Assert.That(rectangle.GetLength(), Is.EqualTo(4500));
+
+
+        }
+        // GetWidth() tests
+        [Test]
+        public void GetWidth_DefaultConstructor_ReturnsOne()
+        {
+            // Arrange
+            Rectangle rectangle = new Rectangle();
+            // Act 
+            int result = rectangle.GetWidth();
+            // Assert
+            Assert.That(result, Is.EqualTo(1));
+        }
+
+        [Test]
+        public void GetWidth_MinBoundary_ReturnsOne()
+        {
+            // Arrange
+            Rectangle rectangle = new Rectangle(5, 1);
+            // Act 
+            int result = rectangle.GetWidth();
+            // Assert
+            Assert.That(result, Is.EqualTo(1));
+        }
+
+        [Test]
+        public void GetWidth_MaxBoundary_ReturnsMax()
+        {
+            // Arrange
+            Rectangle rectangle = new Rectangle(10, 4500);
+            // Act 
+            int result = rectangle.GetWidth();
+            // Assert
+            Assert.That(result, Is.EqualTo(4500));
+        }
+
+        [Test]
         public void SetWidth_WidthInput1_Returns1()
         {
             // Arrange
